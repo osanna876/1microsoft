@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Housing - UniHomes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                <a href="home" style="text-decoration: none; color: inherit;">UniHomes</a>
+              </div>
+                <div class="nav-links">
+                    <a href="home">Browse</a>
+                    <a href="bookmarks">My Bookmarks</a>
+                    <a href="profile">
+                        <div class="user-profile">
+                            <img id="user-avatar" src="https://via.placeholder.com/32/4a6fa5/ffffff?text=U" alt="User" class="user-avatar">
+                        </div>
+                    </a>
+                    <a href="index">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Find Your Perfect Student Home</h1>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search by location, price, or features...">
+            <button id="search-btn" class="btn">Search</button>
+        </div>
+        <div class="housing-grid" id="housing-grid">
+            <!-- Properties will be loaded here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

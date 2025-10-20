@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details - UniHomes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                <a href="home" style="text-decoration: none; color: inherit;">UniHomes</a>
+              </div>
+                <div class="nav-links">
+                    <a href="home">Back to Listings</a>
+                    <a href="bookmarks">My Bookmarks</a>
+                    <a href="profile">
+                        <div class="user-profile">
+                            <img id="user-avatar" src="https://via.placeholder.com/32/4a6fa5/ffffff?text=U" alt="User" class="user-avatar">
+                        </div>
+                    </a>
+                    <a href="index">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="profile-header">
+            <div class="profile-header-top">
+                <h1 class="profile-title" id="profile-title">Modern Apartment Near Campus</h1>
+                <button id="bookmark-profile-btn" class="bookmark-btn">
+                    <span class="bookmark-icon">☆</span>
+                    <span class="bookmark-text">Bookmark</span>
+                </button>
+            </div>
+            <div class="profile-price" id="profile-price">$1,200/month</div>
+            <div class="profile-images">
+                <div class="main-image" id="profile-main-image"></div>
+                <div class="secondary-images">
+                    <div class="secondary-image" id="profile-image-1"></div>
+                    <div class="secondary-image" id="profile-image-2"></div>
+                </div>
+            </div>
+            <div class="profile-details">
+                <div class="detail-section">
+                    <h3>Property Details</h3>
+                    <ul class="features-list" id="property-features"></ul>
+                </div>
+                <div class="detail-section">
+                    <h3>Landlord Information</h3>
+                    <div class="landlord-info">
+                        <div class="landlord-avatar"></div>
+                        <div>
+                            <h4 id="landlord-name">John Smith</h4>
+                            <p id="landlord-rating">Rating: 4.8/5</p>
+                            <p id="landlord-verified">Verified Landlord</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 15px;" id="landlord-description">John has been renting to students for over 5 years and is known for responsive maintenance and fair pricing.</p>
+                    <button id="contact-landlord" class="btn" style="margin-top: 15px;">Contact Landlord</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

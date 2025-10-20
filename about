@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - UniHomes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+              <div class="logo">
+                <a href="home" style="text-decoration: none; color: inherit;">UniHomes</a>
+              </div>
+                <div class="nav-links">
+                    <a href="home">Home</a>
+                    <a href="about">About</a>
+                    <a href="login">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="page-content">
+            <h1 class="page-title">About UniHomes</h1>
+            <div class="about-section">
+                <h2>Our Mission</h2>
+                <p>UniHomes connects students with quality housing options near their campuses, making the search for accommodation simple, safe, and efficient.</p>
+                
+                <h2>For Students</h2>
+                <p>Find verified properties, read landlord reviews, and bookmark your favorite listings. Our platform ensures you find housing that meets your needs and budget.</p>
+                
+                <h2>For Landlords</h2>
+                <p>Reach thousands of students looking for accommodation. List your properties with detailed information and manage your listings easily.</p>
+                
+                <h2>Safety First</h2>
+                <p>All landlords are verified, and we prioritize your safety throughout the housing search process.</p>
+            </div>
+            <div class="center-content">
+                <a href="login" class="btn">Get Started Today</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

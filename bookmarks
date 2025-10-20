@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookmarks - UniHomes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                <a href="home" style="text-decoration: none; color: inherit;">UniHomes</a>
+              </div>
+                <div class="nav-links">
+                    <a href="home">Browse</a>
+                    <a href="bookmarks">My Bookmarks</a>
+                    <a href="profile">
+                        <div class="user-profile">
+                            <img id="user-avatar" src="https://via.placeholder.com/32/4a6fa5/ffffff?text=U" alt="User" class="user-avatar">
+                        </div>
+                    </a>
+                    <a href="index">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">My Bookmarked Properties</h1>
+        <div id="bookmarks-message" class="hidden" style="text-align: center; padding: 40px; background: white; border-radius: 8px; margin-bottom: 20px;">
+            <p>You haven't bookmarked any properties yet.</p>
+            <p>Browse listings and click the bookmark icon ☆ to save properties you're interested in.</p>
+        </div>
+        <div class="housing-grid" id="bookmarks-grid"></div>
+        <div class="center-content">
+            <a href="home" class="btn btn-secondary">Back to Listings</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

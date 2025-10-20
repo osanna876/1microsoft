@@ -1,0 +1,24 @@
+There are a few features to this website that can be changed and personalised to be called our own.
+
+1. Clearly outline what features are available to students vs landlords.
+
+UI design:
+- Colour Scheme
+- Buttons
+- Icons
+- - Use of the 60/30/10 rule
+
+UX Design:
+- Navigation bar consistency
+- Composition of page elements
+- Reduction of page amounts
+- Increased use of drop-down menus (that are consistent)
+	- Could replace the nav bar
+- Reduced UI.
+- Smaller tiles
+- Animations at key areas
+
+Backend:
+- Allow users to properly sign up (even with google)
+- Allow users to properly login
+- Create a location feature that shows the location of an area over a map if permitted by the landlord.

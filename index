@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniHomes - Student Housing Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                <a href="home" style="text-decoration: none; color: inherit;">UniHomes</a>
+              </div>
+                <div class="nav-links">
+                    <a href="index">Home</a>
+                    <a href="about">About</a>
+                    <a href="login">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="welcome-hero">
+            <h1>Welcome to UniHomes</h1>
+            <p class="hero-subtitle">Find Your Perfect Student Accommodation</p>
+            <p class="hero-description">
+                Connect with verified landlords, discover amazing properties near your campus, 
+                and make your university living experience unforgettable.
+            </p>
+            <div class="hero-features">
+                <div class="feature">
+                    <h3>🎓 For Students</h3>
+                    <p>Browse verified properties, save favorites, and connect directly with landlords.</p>
+                </div>
+                <div class="feature">
+                    <h3>🏠 For Landlords</h3>
+                    <p>List your properties, reach thousands of students, and manage your listings easily.</p>
+                </div>
+            </div>
+            <a href="login" class="btn btn-large">Get Started</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
